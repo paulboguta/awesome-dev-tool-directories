@@ -4,7 +4,7 @@
 
 If you're shipping a **dev tool**, CLI, library, or developer-focused SaaS, your audience hangs out in different places than the average SaaS buyer. This list curates directories, launch platforms, and communities where developers actually look for new tools — sorted by category and audience reach.
 
-**17 directories** curated and last updated **2026-05-16**. All entries verified for activity and tagged with Domain Rating, follow type, and pricing.
+**18 directories** curated and last updated **2026-05-16**. All entries verified for activity and tagged with Domain Rating, follow type, and pricing.
 
 ## Contents
 
@@ -39,6 +39,7 @@ If you're shipping a **dev tool**, CLI, library, or developer-focused SaaS, your
 
 *Directories specifically for developer tools, libraries, and CLIs.*
 
+- **[Findly.tools](https://findly.tools)** · DR 82 · dofollow · free + paid tier — SaaS, AI and dev tools directory. Free listing stays live with a small badge; one-time Premium removes it.
 - **[StackShare](https://stackshare.io)** · DR 72 · dofollow · free — Dev-facing only.
 - **[Tidy Repo](https://tidyrepo.com)** · DA 59 · dofollow · free
 - **[DevHunt](https://devhunt.org)** · DR 45 · dofollow · free — GitHub PR submission.
