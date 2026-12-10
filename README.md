@@ -28,6 +28,7 @@ If you're shipping a **dev tool**, CLI, library, or developer-focused SaaS, your
 *Platforms built around launches — communities of early adopters who check daily/weekly for new products.*
 
 - **[Peerlist Launchpad](https://peerlist.io)** · DR 64 · nofollow · free — Weekly launchpad (Wed-Sun).
+- **[RadarMakers](https://radarmakers.com)** · nofollow · free - Free launch platform where makers list working products and collect ratings and comments.
 
 ## Software Review Sites
 
