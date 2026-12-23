@@ -42,6 +42,7 @@ If you're shipping a **dev tool**, CLI, library, or developer-focused SaaS, your
 - **[StackShare](https://stackshare.io)** · DR 72 · dofollow · free — Dev-facing only.
 - **[Tidy Repo](https://tidyrepo.com)** · DA 59 · dofollow · free
 - **[DevHunt](https://devhunt.org)** · DR 45 · dofollow · free — GitHub PR submission.
+- **[BestMCPServers](https://bestmcpservers.ai)** · dofollow · free — Open directory of 4,900+ Model Context Protocol (MCP) servers with per-client install configs and free maker claiming via GitHub PR.
 
 ## Publishing Platforms (Developer-Focused)
 
